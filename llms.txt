@@ -1,0 +1,19 @@
+# crdtext
+
+> Zero-dependency pure-Python Replicated Growable Array (RGA) text CRDT with causal buffering, version vectors, tombstone compaction, state merge, and continuous `0-100%` analog confidence calibration (`70%` Default Usable Confidence) for Multi-Silo Org Brain document workflows.
+
+## Core Files
+
+- [README.md](README.md): RGA ordering rule, out-of-order/duplicate delivery guarantees, compaction protocol, and API table.
+- [crdtext/](crdtext/): Pure-stdlib `Doc` RGA CRDT core, JSON op/state serialization, CLI demo, and UNG node wrappers.
+- [SKILL.md](SKILL.md): Agent skill guide with Python/CLI quickstart and `70%` Default Usable Confidence analog calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Distributed systems lineage (Roh et al. RGA, Shapiro et al. CRDTs, Lamport logical clocks, Kleppmann non-interleaving).
+- [LICENSE](LICENSE): MIT license.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog confidence/contention engine, and MCP server.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for multi-silo `0-100` analog confidence.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Reference walkthrough of multi-silo CodeGraph, DocGraph, and converged note synchronization.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Plans](https://teleionlabs.com/pricing): Hosted remote MCP Multi-Silo Org Brain plans.
