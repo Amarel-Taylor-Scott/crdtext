@@ -1,0 +1,19 @@
+{"from": "github:Amarel-Taylor-Scott/crdtext", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#compaction-forgetting-tombstones", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#complexity---reference-grade-not-a-rope", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#delivery-guarantees", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#guarantees-each-mapped-to-a-test", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#install", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#limitations", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#quickstart---concurrent-edits-converge", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#the-ordering-rule-the-rga-tie-break", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/README.md#why", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/SKILL.md", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/crdtext", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/crdtext/__init__.py", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/crdtext/__main__.py", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/crdtext/cli.py", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/crdtext/core.py", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/crdtext/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/crdtext/tests", "to": "github:Amarel-Taylor-Scott/crdtext", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
